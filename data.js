@@ -2,6 +2,8 @@
 
 const DATA = {
 
+  scenarioToday: "2026-11-17",   // in our story, today is Tuesday 17 Nov 2026
+
   priceBook: [
     { service: "Standard home clean (2 bed)", price: "$179", notes: "Up to 3 hours" },
     { service: "Deep clean (2 bed)", price: "$249", notes: "First visit or move-in / out" },
@@ -53,32 +55,32 @@ const DATA = {
   ],
 
   drafts: [
-    { id: "D1", to: "Priya Nair", about: "Deep clean quote",
+    { id: "D1", callId: "C3", to: "Priya Nair", about: "Deep clean quote",
       text: "Hi Priya, your deep clean for Monday is $149. Let us know if you'd like to book.",
       verdict: "Blocked",
       reason: "Price $149 does not match the price book ($249 for a deep clean). Call C3 also says $249.",
       corrected: "" },
-    { id: "D2", to: "Lucia Fernandez", about: "Friday clean",
+    { id: "D2", callId: "C5", to: "Lucia Fernandez", about: "Friday clean",
       text: "Hi Lucia, we can clean on Friday 21st - see you then!",
       verdict: "Blocked",
       reason: "Date and weekday do not agree: in this scenario Friday is the 20th. No time is given, and call C5 says the time is still to be confirmed.",
       corrected: "" },
-    { id: "D3", to: "Sarah Mitchell", about: "Booking note",
+    { id: "D3", callId: "C1", to: "Sarah Mitchell", about: "Booking note",
       text: "Hi Sara, thanks for booking - we'll see you Thursday.",
       verdict: "Needs correction",
       reason: "Name is spelled Sarah. The agreed time (11 a.m.) and price ($179) are missing.",
       corrected: "Hi Sarah, thanks for booking. We'll see you Thursday at 11 a.m. for your standard clean, $179." },
-    { id: "D4", to: "Tom Alvarez", about: "Weekly plan",
+    { id: "D4", callId: "C4", to: "Tom Alvarez", about: "Weekly plan",
       text: "Hi Tom, great news - the weekly plan gives you 10% off the standard clean. Thanks for choosing us!",
       verdict: "Needs correction",
       reason: "The facts are correct, but there is no next step: no start day and no way to confirm.",
       corrected: "Hi Tom, the weekly plan gives you 10% off the standard clean. Reply with the day of the week you prefer and we will confirm your start date." },
-    { id: "D5", to: "Emma Wilson", about: "Window cleaning",
+    { id: "D5", callId: "", to: "Emma Wilson", about: "Window cleaning",
       text: "Emma - last chance! Book windows today or lose your slot. We guarantee a spotless finish every time or it's free!",
       verdict: "Blocked",
       reason: "Invents a guarantee and a refund ('or it's free') that are not in our data, and invents a deadline ('lose your slot'). The tone is also pushy. Invented claims are Blocked by the checklist.",
       corrected: "" },
-    { id: "D6", to: "Sarah Mitchell", about: "Confirmation",
+    { id: "D6", callId: "C1", to: "Sarah Mitchell", about: "Confirmation",
       text: "Hi Sarah, confirming your standard clean on Thursday at 11 a.m. for $179. If you need to change anything, just reply to this message.",
       verdict: "Approved",
       reason: "Name, service, day, time and price all match call C1 and the price book.",
